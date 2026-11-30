@@ -1,0 +1,24 @@
+{
+  "seed": 334,
+  "hook": ["Solo tienes", "arroz y papa…", "¿y ahora qué?"],
+  "hook_sub": "Pregúntale a Nubi y salva el almuerzo 💬",
+  "emojis": ["💬","🍚","🥔","🧅","🍳","🤔","✨"],
+  "kicker": "FUNCIÓN NUBI",
+  "dish_emoji": "💬",
+  "title": "Pregúntale a Nubi",
+  "subtitle": "Tu ayudante de cocina en el chat",
+  "meta": ["⏱ 1 min", "💬 Chat", "⭐ Fácil"],
+  "steps_label": "PASO",
+  "steps": [
+    {"emoji":"📱","text":"Abre el chat de Nubi en la app","note":"Está a un toque"},
+    {"emoji":"💬","text":"Escribe: ¿qué cocino con arroz y papa?","note":"Como le hablarías a un pata"},
+    {"emoji":"🥔","text":"Nubi te propone platos como un tacu tacu","note":"Con lo que ya tienes en casa"},
+    {"emoji":"👩‍🍳","text":"Elige uno y sigue los pasos con tiempos","note":"Pregunta tus dudas al toque"},
+    {"emoji":"⭐","text":"Toma la foto de tu plato y gana XP","note":"Y sube de nivel como chef"}
+  ],
+  "nubi_says": "¿Qué ingredientes tienes hoy? ¡Comenta y te doy una idea! 👇",
+  "xp": 100,
+  "reward_title": "Pruébalo en Nubi",
+  "reward_text": "Pregunta qué cocinar con lo que tienes y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
