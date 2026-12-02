@@ -1,0 +1,24 @@
+{
+  "seed": 336,
+  "hook": ["¿Tus papas", "salen blanditas?", "Fríelas 2 veces"],
+  "hook_sub": "Salchipapa casera bien crocante 🍟",
+  "emojis": ["🍟","🌭","🥔","🧂","🥫","🔥"],
+  "kicker": "RECETA PERUANA",
+  "dish_emoji": "🍟",
+  "title": "Salchipapa casera",
+  "subtitle": "Más crocante que en la calle",
+  "meta": ["⏱ 35 min", "👥 2 personas", "⭐ Fácil"],
+  "steps_label": "PASO",
+  "steps": [
+    {"emoji":"🥔","text":"Corta 4 papas amarillas o blancas en bastones","note":"Remójalas 15 min en agua fría y sécalas bien"},
+    {"emoji":"🔥","text":"Primera fritura: 6 min en aceite a fuego medio","note":"Que se cocinen sin dorar y sácalas"},
+    {"emoji":"🌭","text":"Corta 4 salchichas en rodajas y fríelas 3 min","note":"Hasta que doren y se abran"},
+    {"emoji":"🍟","text":"Segunda fritura: papas 3 min a fuego alto","note":"Doraditas y crocantes, escúrrelas"},
+    {"emoji":"🧂","text":"Mezcla papas y salchichas con sal al gusto","note":"Sirve con mayonesa, kétchup o ají"}
+  ],
+  "nubi_says": "¡El secreto es la doble fritura y secar bien las papas! 😉",
+  "xp": 120,
+  "reward_title": "Cocínalo en Nubi",
+  "reward_text": "Sigue los pasos, toma la foto de tu plato y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
