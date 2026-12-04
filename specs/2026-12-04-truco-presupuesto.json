@@ -1,0 +1,23 @@
+{
+  "seed": 338,
+  "hook": ["¿Se te va", "la plata", "en comida?"],
+  "hook_sub": "Come rico gastando menos 💚",
+  "emojis": ["🛒","🥕","🍚","🫘","📝","🥚"],
+  "kicker": "TRUCO DE COCINA",
+  "dish_emoji": "🛒",
+  "title": "Comer rico gastando menos",
+  "subtitle": "4 consejos para tu bolsillo",
+  "meta": ["⏱ 15 min", "👥 Toda la familia", "⭐ Fácil"],
+  "steps_label": "TRUCO",
+  "steps": [
+    {"emoji":"📝","text":"Planifica el menú de la semana antes de ir al mercado","note":"Haz tu lista y compra solo lo que necesitas"},
+    {"emoji":"🥕","text":"Compra verduras y frutas de temporada","note":"Están más frescas y a mejor precio"},
+    {"emoji":"🫘","text":"Usa menestras y huevo como proteína varias veces","note":"Lentejas, frejoles o pallares rinden un montón"},
+    {"emoji":"🍚","text":"Cocina una olla grande y repártela en tápers","note":"Refrigera antes de 2 horas, come en 3 días"}
+  ],
+  "nubi_says": "¡Dile a Nubi qué tienes en casa y te arma el menú! 😉",
+  "xp": 90,
+  "reward_title": "Cocínalo en Nubi",
+  "reward_text": "Sigue los pasos, toma la foto de tu plato y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
