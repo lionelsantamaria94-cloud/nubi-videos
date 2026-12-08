@@ -1,0 +1,23 @@
+{
+  "seed": 342,
+  "hook": ["¿Antojo de", "algo dulce?", "Arroz con leche"],
+  "hook_sub": "Cremosito como el de casa 🍚",
+  "emojis": ["🍚","🥛","🍯","🌰","🍇","✨"],
+  "kicker": "POSTRE PERUANO",
+  "dish_emoji": "🍚",
+  "title": "Arroz con leche",
+  "subtitle": "Cremoso y fácil",
+  "meta": ["⏱ 40 min", "👥 6 personas", "⭐ Fácil"],
+  "steps_label": "PASO",
+  "steps": [
+    {"emoji":"🍚","text":"Hierve 1 taza de arroz en 3 tazas de agua","note":"Con 1 rama de canela y 3 clavos de olor"},
+    {"emoji":"🥛","text":"Cuando esté suave, agrega 1 lata de leche evaporada","note":"Fuego bajo y mueve seguido"},
+    {"emoji":"🍯","text":"Añade 1 lata de leche condensada y pasas","note":"Cocina 10 min hasta que espese"},
+    {"emoji":"✨","text":"Apaga, retira la canela y espolvorea canela molida","note":"Rico tibio o frío"}
+  ],
+  "nubi_says": "¡Mueve sin parar al final para que no se pegue! 😉",
+  "xp": 110,
+  "reward_title": "Cocínalo en Nubi",
+  "reward_text": "Sigue los pasos, toma la foto de tu plato y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
