@@ -1,0 +1,23 @@
+{
+  "seed": 344,
+  "hook": ["¿Cocinas", "7 días seguidos?", "Reto racha 🔥"],
+  "hook_sub": "Platos caseros, fáciles y ricos",
+  "emojis": ["🔥","🍳","🍚","🥔","🍗","🏆"],
+  "kicker": "RETO NUBI",
+  "dish_emoji": "🔥",
+  "title": "Reto racha",
+  "subtitle": "7 días cocinando en casa",
+  "meta": ["📅 7 días", "🍽 1 plato al día", "⭐ Fácil"],
+  "steps_label": "PASO",
+  "steps": [
+    {"emoji":"🍳","text":"Día 1: huevos revueltos con 2 huevos y tomate","note":"Cocina hasta que el huevo cuaje bien"},
+    {"emoji":"🥔","text":"Día 3: papa a la huancaína con 4 papas","note":"Hierve las papas unos 20 minutos"},
+    {"emoji":"🍗","text":"Día 5: pollo saltado con 400 g de pechuga","note":"Que no quede rosado por dentro"},
+    {"emoji":"📸","text":"Cada día toma la foto de tu plato en Nubi","note":"Si cortas la racha, vuelves a empezar"}
+  ],
+  "nubi_says": "¡Comenta en qué día vas! 👇",
+  "xp": 180,
+  "reward_title": "Acepta el reto en Nubi",
+  "reward_text": "Cocina 7 días seguidos, sube tus fotos y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
