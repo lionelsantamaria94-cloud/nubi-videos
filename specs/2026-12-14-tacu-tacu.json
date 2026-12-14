@@ -1,0 +1,24 @@
+{
+  "seed": 348,
+  "hook": ["¿Sobró arroz", "y frejoles?", "Haz tacu tacu"],
+  "hook_sub": "El clásico criollo que no bota nada 🍳",
+  "emojis": ["🍚","🫘","🧅","🌶️","🍳","🔥"],
+  "kicker": "RECETA PERUANA",
+  "dish_emoji": "🫘",
+  "title": "Tacu tacu casero",
+  "subtitle": "Con arroz y frejoles de ayer",
+  "meta": ["⏱ 25 min", "👥 2 personas", "⭐ Media"],
+  "steps_label": "PASO",
+  "steps": [
+    {"emoji":"🧅","text":"Sofríe 1/2 cebolla picada, 2 ajos y 1 cda de ají amarillo","note":"Fuego medio, hasta que dore"},
+    {"emoji":"🫘","text":"Agrega 2 tazas de frejoles cocidos y aplasta un poco","note":"Calienta 3 minutos"},
+    {"emoji":"🍚","text":"Suma 2 tazas de arroz de ayer y mezcla bien","note":"Sal y orégano al gusto"},
+    {"emoji":"🔥","text":"Dale forma en la sartén con aceite y dora por ambos lados","note":"Voltéalo con ayuda de un plato"},
+    {"emoji":"🍳","text":"Sírvelo con huevo frito bien cocido y salsa criolla","note":"¡O con un bistec!"}
+  ],
+  "nubi_says": "¡La sartén bien caliente hace la costrita dorada! 😋",
+  "xp": 140,
+  "reward_title": "Cocínalo en Nubi",
+  "reward_text": "Sigue los pasos, toma la foto de tu plato y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
