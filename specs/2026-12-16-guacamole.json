@@ -1,0 +1,24 @@
+{
+  "seed": 350,
+  "hook": ["¿Reunión en casa", "y sin piqueo?", "Haz guacamole"],
+  "hook_sub": "Fresquito y listo en 10 minutos 🥑",
+  "emojis": ["🥑","🍅","🧅","🍋","🌿","🎉"],
+  "kicker": "PIQUEO FÁCIL",
+  "dish_emoji": "🥑",
+  "title": "Guacamole casero",
+  "subtitle": "Para compartir con todos",
+  "meta": ["⏱ 10 min", "👥 4 personas", "⭐ Fácil"],
+  "steps_label": "PASO",
+  "steps": [
+    {"emoji":"🥑","text":"Machaca 2 paltas maduras con un tenedor","note":"Deja algunos trocitos, queda más rico"},
+    {"emoji":"🍋","text":"Agrega el jugo de 1 limón y 1/2 cdta de sal","note":"El limón ayuda a que no se oscurezca"},
+    {"emoji":"🍅","text":"Suma 1 tomate sin semillas y 1/4 de cebolla, picaditos","note":"Sin semillas no queda aguado"},
+    {"emoji":"🌿","text":"Mezcla con 2 cdas de culantro picado","note":"¿Te gusta picante? Ponle ají limo"},
+    {"emoji":"🎉","text":"Sírvelo al momento con chifles o camote frito","note":"¡El toque peruano!"}
+  ],
+  "nubi_says": "¡Elige paltas que cedan un poquito al apretarlas! 😉",
+  "xp": 90,
+  "reward_title": "Prepáralo en Nubi",
+  "reward_text": "Sigue los pasos, toma la foto de tu plato y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
