@@ -1,0 +1,24 @@
+{
+  "seed": 356,
+  "hook": ["¿Llegas al mercado", "y te olvidas", "de la mitad?"],
+  "hook_sub": "Nubi arma tu lista de compras 🛒",
+  "emojis": ["🛒","📝","🥔","🧅","🍅","🍗","✨"],
+  "kicker": "FUNCIÓN NUBI",
+  "dish_emoji": "🛒",
+  "title": "Tu lista de compras",
+  "subtitle": "Solo con lo que te falta",
+  "meta": ["⏱ 1 min", "📝 Lista", "⭐ Fácil"],
+  "steps_label": "PASO",
+  "steps": [
+    {"emoji":"📱","text":"Elige en Nubi la receta que quieres cocinar","note":"Para hoy o para toda la semana"},
+    {"emoji":"✅","text":"Marca los ingredientes que ya tienes en casa","note":"Revisa tu refri y despensa"},
+    {"emoji":"📝","text":"Nubi arma la lista solo con lo que te falta","note":"Nada de comprar repetido"},
+    {"emoji":"🛒","text":"Ve al mercado y tacha cada cosa que compras","note":"Rápido y sin olvidos"},
+    {"emoji":"⭐","text":"Cocina, toma la foto de tu plato y gana XP","note":"Y sube de nivel como chef"}
+  ],
+  "nubi_says": "¿Qué es lo que siempre se te olvida comprar? ¡Comenta! 👇",
+  "xp": 100,
+  "reward_title": "Pruébalo en Nubi",
+  "reward_text": "Arma tu lista de compras, cocina y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
