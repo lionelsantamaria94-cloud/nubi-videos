@@ -1,0 +1,24 @@
+{
+  "seed": 358,
+  "hook": ["El postre", "morado que", "nunca falla"],
+  "hook_sub": "Mazamorra morada casera 💜",
+  "emojis": ["🌽","🍍","🍎","🍋","💜","✨"],
+  "kicker": "POSTRE PERUANO",
+  "dish_emoji": "💜",
+  "title": "Mazamorra morada",
+  "subtitle": "Espesita y con frutas",
+  "meta": ["⏱ 1 h 15 min", "👥 6 personas", "⭐ Fácil"],
+  "steps_label": "PASO",
+  "steps": [
+    {"emoji":"🌽","text":"Hierve 1/2 kg de maíz morado en 3 L de agua","note":"Con canela, clavo y cáscara de piña, 45 min"},
+    {"emoji":"🥣","text":"Cuela y vuelve a hervir con 1 taza de azúcar","note":"Deben quedar unos 2 litros"},
+    {"emoji":"🍍","text":"Agrega piña, manzana y guindones picados","note":"Cocina 10 minutos a fuego medio"},
+    {"emoji":"🥄","text":"Echa 1/2 taza de chuño disuelto en agua fría","note":"Mueve sin parar hasta que espese"},
+    {"emoji":"🍋","text":"Apaga, añade el jugo de 1 limón y sirve","note":"Con canela en polvo encima"}
+  ],
+  "nubi_says": "¿Mazamorra sola o en combinado con arroz con leche? 👇",
+  "xp": 130,
+  "reward_title": "Cocínalo en Nubi",
+  "reward_text": "Sigue los pasos, toma la foto de tu plato y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
