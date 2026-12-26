@@ -1,0 +1,23 @@
+{
+  "seed": 360,
+  "hook": ["¿Tus papas fritas", "salen blanditas?", "Esto lo cambia todo"],
+  "hook_sub": "Crocantes por fuera, suaves por dentro 🍟",
+  "emojis": ["🥔","🍟","💧","🧂","🔥","😋"],
+  "kicker": "TRUCO DE COCINA",
+  "dish_emoji": "🍟",
+  "title": "Papas fritas crocantes",
+  "subtitle": "4 trucos que nunca fallan",
+  "meta": ["⏱ 40 min", "👥 4 personas", "⭐ Fácil"],
+  "steps_label": "TRUCO",
+  "steps": [
+    {"emoji":"🥔","text":"Corta 1 kg de papa amarilla en bastones parejos","note":"Del mismo grosor para que se cocinen igual"},
+    {"emoji":"💧","text":"Remójalas 20 minutos en agua fría","note":"Así sueltan el almidón"},
+    {"emoji":"🧻","text":"Sécalas muy bien con papel toalla","note":"El agua hace que el aceite salte"},
+    {"emoji":"🔥","text":"Fríe 2 veces: primero suave, luego bien caliente","note":"Escúrrelas y échales sal al final"}
+  ],
+  "nubi_says": "¿Con ají, mayonesa o huancaína? Cuéntame 👇",
+  "xp": 100,
+  "reward_title": "Cocínalo en Nubi",
+  "reward_text": "Sigue los pasos, toma la foto de tu plato y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
