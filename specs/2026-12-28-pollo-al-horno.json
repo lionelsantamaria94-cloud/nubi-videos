@@ -1,0 +1,23 @@
+{
+  "seed": 362,
+  "hook": ["¿Tu pollo al horno", "sale seco?", "Así queda jugosito"],
+  "hook_sub": "Con papas doradas y crocantes 🥔",
+  "emojis": ["🍗","🥔","🧄","🍋","🌿","🔥"],
+  "kicker": "RECETA PERUANA",
+  "dish_emoji": "🍗",
+  "title": "Pollo al horno jugoso",
+  "subtitle": "Con papas doradas",
+  "meta": ["⏱ 75 min", "👥 4 personas", "⭐ Fácil"],
+  "steps_label": "PASO",
+  "steps": [
+    {"emoji":"🧄","text":"Adoba 8 presas con ajo, comino, limón y sal","note":"Déjalas reposar 30 minutos en la refri"},
+    {"emoji":"🥔","text":"Corta 1 kg de papa en gajos con aceite y sal","note":"Ponlas en la bandeja alrededor del pollo"},
+    {"emoji":"🔥","text":"Hornea a 200 °C por 1 hora, tapado con papel","note":"Destapa los últimos 20 minutos para dorar"},
+    {"emoji":"✅","text":"Verifica que el jugo salga claro, sin rosado","note":"Así sabes que está bien cocido por dentro"}
+  ],
+  "nubi_says": "¡Báñalo con su jugo a mitad de cocción!",
+  "xp": 130,
+  "reward_title": "Cocínalo en Nubi",
+  "reward_text": "Sigue los pasos, toma la foto de tu plato y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
