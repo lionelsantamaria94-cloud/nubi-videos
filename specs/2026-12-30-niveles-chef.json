@@ -1,0 +1,60 @@
+{
+  "seed": 364,
+  "hook": [
+    "¿Eres Aprendiz",
+    "o ya eres",
+    "Leyenda?"
+  ],
+  "hook_sub": "Tu cocina también tiene niveles 🏆",
+  "emojis": [
+    "⭐",
+    "🏆",
+    "👩‍🍳",
+    "🍲",
+    "🔥",
+    "📸",
+    "🥘"
+  ],
+  "kicker": "FUNCIÓN NUBI",
+  "dish_emoji": "🏆",
+  "title": "Niveles de chef",
+  "subtitle": "De Aprendiz a Leyenda",
+  "meta": [
+    "⭐ Gana XP",
+    "📸 Una foto",
+    "🔥 Sube"
+  ],
+  "steps_label": "PASO",
+  "steps": [
+    {
+      "emoji": "👶",
+      "text": "Empiezas como Aprendiz en tu primera receta",
+      "note": "Todos los chefs empezaron así"
+    },
+    {
+      "emoji": "📸",
+      "text": "Cocina una receta y toma la foto del plato",
+      "note": "Nubi la revisa y te da XP"
+    },
+    {
+      "emoji": "🔥",
+      "text": "Recetas más difíciles te dan más XP",
+      "note": "Y la primera vez, ¡50 % extra!"
+    },
+    {
+      "emoji": "🍽️",
+      "text": "Cocina platos distintos cada día",
+      "note": "Repetir plato el mismo día no suma"
+    },
+    {
+      "emoji": "🏆",
+      "text": "Junta XP, sube de nivel y llega a Leyenda",
+      "note": "¿Hasta dónde llegarás?"
+    }
+  ],
+  "nubi_says": "¡Comenta en qué nivel crees que estás! 👇",
+  "xp": 100,
+  "reward_title": "Pruébalo en Nubi",
+  "reward_text": "Cocina, toma la foto de tu plato y sube de nivel como chef",
+  "cta": "👉 Pruébala gratis · link en la bio"
+}
